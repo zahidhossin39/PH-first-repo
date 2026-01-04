@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+    color: bisque;
+    
+}
+
+ul{
+    color: cyan;
+}
+
+div img{
+    background-size: 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 50px;
+    width: 200px;
+    height: auto;
+    box-shadow: 2px 5px 10px aqua;
+    display:flex;
+    
+}
